@@ -1,0 +1,4 @@
+interface:
+  display_name: "Syllabus PDF to Word"
+  short_description: "Chinese and English syllabus Word output"
+  default_prompt: "Use $syllabus-pdf-to-word to revise this Chinese syllabus PDF and create Chinese and English Word documents."
